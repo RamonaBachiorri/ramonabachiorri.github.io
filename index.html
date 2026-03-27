@@ -1,0 +1,197 @@
+    <!DOCTYPE html>
+    <html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio Evolution | Ramona Bachiorri</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+            
+            body {
+                font-family: 'Inter', sans-serif;
+                background-color: #fdfdfd;
+                scroll-behavior: smooth;
+            }
+            h1, h2, h3 {
+                font-family: 'Playfair Display', serif;
+            }
+            .hero-section {
+                background: linear-gradient(rgba(44, 24, 16, 0.7), rgba(44, 24, 16, 0.7)), url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+            }
+            .skill-badge {
+                background: rgba(255, 255, 255, 0.15);
+                backdrop-filter: blur(10px);
+                border: 1px solid rgba(255, 255, 255, 0.3);
+            }
+            .experience-card {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .experience-card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            }
+            .img-container {
+                position: relative;
+                border-radius: 0.5rem;
+                overflow: hidden;
+                box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+                min-height: 400px;
+                background-color: #f3f4f6;
+            }
+        </style>
+    </head>
+    <body class="text-stone-800">
+
+        <!-- Hero Navigation -->
+        <header class="hero-section min-h-screen flex flex-col items-center justify-center text-center text-white px-6">
+            <div class="max-w-4xl">
+                <h1 class="text-6xl md:text-8xl mb-6 text-white">Ramona Bachiorri</h1>
+                <div class="w-24 h-1 bg-yellow-600 mx-auto mb-8"></div>
+                <p class="text-2xl md:text-3xl font-light italic mb-10 text-stone-200">
+                    L'arte della precisione, dal filo al calice.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 mb-12">
+                    <span class="skill-badge px-6 py-2 rounded-full text-sm font-semibold tracking-widest uppercase text-white">Sommelier 1° Livello</span>
+                    <span class="skill-badge px-6 py-2 rounded-full text-sm font-semibold tracking-widest uppercase text-white">Web Marketing Manager</span>
+                    <span class="skill-badge px-6 py-2 rounded-full text-sm font-semibold tracking-widest uppercase text-white">English B1/B2</span>
+                </div>
+                
+                <!-- Contatti Rapidi in Hero - Solo Icone e Link -->
+                <div class="flex justify-center gap-10 text-white text-2xl mb-12">
+                    <a href="mailto:ramonabachiorri@gmail.com" class="hover:text-yellow-500 transition-colors" title="Invia Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:3388698147" class="hover:text-yellow-500 transition-colors" title="Chiama al telefono">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+
+                <a href="#visione" class="animate-bounce inline-block text-3xl text-white">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </header>
+
+        <!-- La Visione: Il Ponte tra due Carriere -->
+        <section id="visione" class="py-24 px-6 bg-white">
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-24 h-24 bg-stone-100 -z-10"></div>
+                        <div class="img-container flex items-center justify-center">
+                            <img 
+                                src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                                alt="Dettaglio maglieria di lusso e filato" 
+                                class="w-full h-full object-cover"
+                                onerror="this.parentElement.innerHTML='<div class=\'text-stone-400 text-center p-8\'><i class=\'fas fa-cut text-5xl mb-4\'></i><p>Eccellenza nella Maglieria</p></div>'"
+                            >
+                        </div>
+                        <p class="text-sm italic text-stone-500 text-center mt-4 uppercase tracking-widest">Esperienza Manifatturiera 1988 — 2026</p>
+                    </div>
+                    <div>
+                        <h2 class="text-4xl mb-8 font-bold text-stone-900 leading-tight">Dalla cura del manufatto all'arte del benvenuto.</h2>
+                        <p class="text-lg text-stone-600 mb-6 leading-relaxed">
+                            Lavorare per oltre tre decenni nella **maglieria di alta gamma** mi ha insegnato che l'eccellenza risiede nell'invisibile: nella tensione di un filo, nella perfezione di una cucitura, nel rigore del controllo qualità.
+                        </p>
+                        <p class="text-lg text-stone-600 leading-relaxed italic border-l-4 border-yellow-600 pl-4">
+                            Oggi porto questo "occhio clinico" nell'accoglienza. Gestire una struttura o servire un vino richiede lo stesso spirito artigianale: cura del dettaglio, pazienza e il desiderio costante di superare le aspettative dell'ospite.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servizi Specialistici -->
+        <section class="py-24 bg-stone-50">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h2 class="text-5xl mb-16 text-stone-900">Servizi ad Alto Valore</h2>
+                <div class="grid md:grid-cols-3 gap-10">
+                    
+                    <!-- Sommelier -->
+                    <div class="experience-card bg-white p-10 rounded-3xl shadow-sm border border-stone-100">
+                        <div class="w-20 h-20 bg-red-50 text-red-800 rounded-full flex items-center justify-center mx-auto mb-8 text-3xl">
+                            <i class="fas fa-wine-glass"></i>
+                        </div>
+                        <h3 class="text-2xl mb-4 font-bold text-stone-900">Wine Hospitality</h3>
+                        <p class="text-stone-500 mb-6 italic">Sommelier Certificata</p>
+                        <p class="text-stone-600">Valorizzazione della cantina, narrazione del territorio e servizio impeccabile per wine-experience indimenticabili.</p>
+                    </div>
+
+                    <!-- Web Marketing -->
+                    <div class="experience-card bg-white p-10 rounded-3xl shadow-sm border border-stone-100">
+                        <div class="w-20 h-20 bg-blue-50 text-blue-800 rounded-full flex items-center justify-center mx-auto mb-8 text-3xl">
+                            <i class="fas fa-hashtag"></i>
+                        </div>
+                        <h3 class="text-2xl mb-4 font-bold text-stone-900">Digital Identity</h3>
+                        <p class="text-stone-500 mb-6 italic">Marketing Manager</p>
+                        <p class="text-stone-600">Promozione digitale, gestione dei canali social e ottimizzazione della visibilità online per attrarre nuovi flussi turistici.</p>
+                    </div>
+
+                    <!-- Concierge -->
+                    <div class="experience-card bg-white p-10 rounded-3xl shadow-sm border border-stone-100">
+                        <div class="w-20 h-20 bg-yellow-50 text-yellow-700 rounded-full flex items-center justify-center mx-auto mb-8 text-3xl">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h3 class="text-2xl mb-4 font-bold text-stone-900">Guest Relation</h3>
+                        <p class="text-stone-500 mb-6 italic">Inglese B1/B2</p>
+                        <p class="text-stone-600">Accoglienza multilingue proattiva, gestione check-in/out e cura costante delle necessità degli ospiti internazionali.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulazione Gestione Ospite -->
+        <section class="py-24 px-6 bg-white overflow-hidden">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl text-center mb-16 text-stone-900">Eccellenza in Azione</h2>
+                <div class="relative bg-stone-900 rounded-3xl p-8 md:p-12 text-white shadow-2xl">
+                    <i class="fas fa-quote-left text-4xl text-yellow-600 mb-6"></i>
+                    <div class="grid md:grid-cols-2 gap-12 text-white">
+                        <div>
+                            <h4 class="text-yellow-600 font-bold uppercase tracking-widest text-sm mb-4">Caso Studio: L'ospite al centro</h4>
+                            <p class="text-xl italic leading-relaxed font-light">
+                                "Un check-in tardivo non è un problema, è un'opportunità. Trasformo l'attesa in una piccola degustazione guidata, offrendo un assaggio della nostra terra mentre sbrigo le procedure formali. L'ospite non entra solo in una camera, entra in un'esperienza."
+                            </p>
+                        </div>
+                        <div class="flex flex-col justify-center border-l border-stone-700 pl-8">
+                            <p class="text-stone-400 mb-4 uppercase tracking-tighter text-sm">Valori aggiunti:</p>
+                            <ul class="space-y-4 text-lg font-light">
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-yellow-500"></i> Reputazione d'eccellenza</li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-yellow-500"></i> Narrazione del brand</li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-yellow-500"></i> Cura del dettaglio</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <footer class="py-20 bg-stone-50 border-t border-stone-200 text-center">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-4xl mb-6 text-stone-900 font-bold">Uniamo le forze per la Vostra struttura.</h2>
+                <p class="text-xl text-stone-500 mb-12 italic font-light">
+                    Cercate l'affidabilità di chi ha costruito una carriera solida e la freschezza di chi ha studiato per innovare?
+                </p>
+                <div class="flex flex-col md:flex-row justify-center gap-6">
+                    <!-- Pulsante Email Cliccabile senza indirizzo scritto -->
+                    <a href="mailto:ramonabachiorri@gmail.com" class="bg-stone-900 text-white px-10 py-5 rounded-2xl hover:bg-stone-800 transition shadow-xl font-semibold tracking-wide flex items-center justify-center gap-2">
+                        <i class="fas fa-envelope"></i> SCRIVIMI VIA EMAIL
+                    </a>
+                    <!-- Pulsante Telefono -->
+                    <a href="tel:3388698147" class="bg-white text-stone-900 border border-stone-300 px-10 py-5 rounded-2xl hover:bg-stone-100 transition shadow-sm font-semibold tracking-wide flex items-center justify-center gap-2">
+                        <i class="fas fa-phone"></i> CHIAMA ORA
+                    </a>
+                </div>
+                <p class="mt-24 text-stone-400 text-xs tracking-widest uppercase font-semibold">Ramona Bachiorri &copy; 2026 | Professional Heritage</p>
+            </div>
+        </footer>
+
+    </body>
+    </html>
